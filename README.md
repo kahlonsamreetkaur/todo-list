@@ -37,13 +37,10 @@ git clone https://github.com/kahlonsamreetkaur/todo-list.git
 - Add task categories
 - Dark mode
 - Due dates and reminders
-
-## 📸 Preview
-*Add a screenshot here.*
+<img width="1468" height="831" alt="Screenshot 2026-07-23 at 11 58 02 AM" src="https://github.com/user-attachments/assets/0d772eda-ade8-44a2-9508-5b1fb75c4b34" />
 
 ## 👩‍💻 Author
 **Samreet Kaur**  
 B.Tech CSE (AI & ML)
 
----
 ⭐ If you like this project, consider giving it a star on GitHub!
